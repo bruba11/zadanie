@@ -217,7 +217,7 @@ margin-right: 100px;
     cursor: pointer;
     filter: sepia(100%) hue-rotate(85deg) saturate(1000%) contrast(1.2);
 }
-@media (width<=700px) 
+@media (width<=375px) 
 {
 header{
     width: 1300px;
